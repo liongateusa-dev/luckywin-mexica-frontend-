@@ -15,7 +15,7 @@
 
 // Replace with the real WhatsApp number in international format, no spaces,
 // no leading "+". Example: "5215512345678" for a Mexico mobile number.
-export const WHATSAPP_NUMBER_PLACEHOLDER = "521XXXXXXXXXX";
+export const WHATSAPP_NUMBER_PLACEHOLDER = "12272866198";
 
 export function getWhatsAppLink(message) {
   const base = `https://wa.me/${WHATSAPP_NUMBER_PLACEHOLDER}`;
